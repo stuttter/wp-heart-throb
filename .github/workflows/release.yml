@@ -26,7 +26,7 @@ permissions:
 
 jobs:
   release:
-    uses: stuttter/.github/.github/workflows/wordpress-plugin-release.yml@3239b429767436a50667cb7bf1d06a2e3e459a3e
+    uses: stuttter/.github/.github/workflows/wordpress-plugin-release.yml@c11081c813bea889ad5b6797cfd5abfe36764ef3
     permissions:
       contents: write
     secrets:
