@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-04)
+
+- Declare compatibility with WordPress 7.2.
+
 ## 1.1.0 (2026-09-16)
 
 * Avoid an undefined-array-key warning when Heartbeat data omits the plugin key
